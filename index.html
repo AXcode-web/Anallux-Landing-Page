@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ANALLUX - Ana Guerra | Design & Social Media</title>
+    <!-- Descrição e SEO -->
+    <meta name="description"
+        content="Agência criativa especializada em design gráfico e social media. Transformamos ideias em marcas inesquecíveis.">
+    <meta name="keywords"
+        content="design, social media, branding, identidade visual, marketing digital, agência criativa">
+    <meta name="author" content="ANALLUX - Ana Guerra">
+    <meta property="og:title" content="ANALLUX - Ana Guerra | Design & Social Media">
+    <meta property="og:description"
+        content="Agência criativa especializada em design gráfico e social media. Transformamos ideias em marcas inesquecíveis.">
+    <meta property="og:image" content="https://axcode-web.github.io/Anallux-Landing-Page/assets/img/logo Anallux.png">
+    <meta property="og:url" content="https://axcode-web.github.io/Anallux-Landing-Page/">
+    <meta property="og:type" content="website">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="assets/img/logo Anallux.png" type="image/png">
+</head>
+
+<body>
+    <!-- Header -->
+    <header id="header" class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="assets/img/logo Anallux.png" alt="ANALLUX Panda" class="logo-img">
+                    <div class="logo-text">ANALLUX</div>
+                </div>
+                <!-- Navegação Desktop -->
+                <nav class="nav-desktop">
+                    <a href="#home" class="nav-link">Início</a>
+                    <a href="#about" class="nav-link">Sobre Mim</a>
+                    <a href="#portfolio" class="nav-link">Meus Projetos</a>
+                    <a href="#pricing" class="nav-link">Pacote de Planos</a>
+                    <a href="#contact" class="nav-link">Contato</a>
+                </nav>
+            </div>
+            <!-- Mobile menu button -->
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+                <span class="menu-icon" id="menu-icon">☰</span>
+            </button>
+        </div>
+        <!-- Mobile Navigation -->
+        <nav class="nav-mobile" id="mobile-nav">
+            <a href="#home" class="nav-link" onclick="closeMobileMenu()">Início</a>
+            <a href="#about" class="nav-link" onclick="closeMobileMenu()">Sobre Mim</a>
+            <a href="#portfolio" class="nav-link" onclick="closeMobileMenu()">Meus Projetos</a>
+            <a href="#pricing" class="nav-link" onclick="closeMobileMenu()">Pacote de Planos</a>
+            <a href="#contact" class="nav-link" onclick="closeMobileMenu()">Contato</a>
+            <div class="mobile-buttons">
+            </div>
+        </nav>
+        </div>
+    </header>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    ANALLUX
+                    <span class="hero-subtitle">Ana Guerra</span>
+                </h1>
+                <h2 class="hero-description">Serviços de Design & Social Media</h2>
+                <p class="hero-text">
+                    Criamos identidades visuais marcantes e estratégias de social media
+                    que fazem sua marca se destacar e conquistar mais clientes.
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn btn-neon" onclick="openWhatsApp('Olá! Gostaria de fazer meu Orçamento.')">
+                        Fazer Orçamento
+                        <span class="btn-icon">→</span>
+                    </button>
+                    <a href="https://www.canva.com/design/DAGLrcxTtec/dn-z_-QX7QvOhhk5K_ONzQ/edit" target="_blank"
+                        class="btn btn-outline-white">
+                        <span class="btn-icon">▶</span>
+                        Ver Portfólio
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <div class="stat-number">+200</div>
+                        <div class="stat-label">Projetos Entregues</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">100%</div>
+                        <div class="stat-label">Clientes Satisfeitos</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">5★</div>
+                        <div class="stat-label">Avaliação Média</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Floating elements -->
+        <div class="floating-element floating-1"></div>
+        <div class="floating-element floating-2"></div>
+    </section>
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <h2 class="section-title">
+                        Sobre
+                        <span class="gradient-text">Ana Guerra</span>
+                    </h2>
+                    <div class="about-text">
+                        <p>
+                            Sou Ana Guerra, designer gráfica e estudante de Marketing Digital na Unibra.
+                            Trabalho com branding, redes sociais e estratégias de comunicação visual
+                            voltadas para negócios que querem se destacar no digital.
+                        </p>
+                        <p>
+                            Com experiência prática e uma visão estratégica, ajudo marcas a se posicionarem
+                            com identidade, propósito e profissionalismo.
+                        </p>
+                    </div>
+                    <div class="about-card">
+                        <h3 class="card-title">Sobre a Anallux</h3>
+                        <p>
+                            Nasceu do desejo de transformar ideias em presença digital com impacto real.
+                            Mais do que uma agência, somos uma equipe apaixonada por resultados, criatividade e
+                            crescimento.
+                        </p>
+                        <p>
+                            Atuamos com foco em marketing para redes sociais, oferecendo soluções completas em
+                            Design, Social Media e posicionamento de marca, especialmente para pequenos negócios,
+                            empreendedores e projetos que estão em fase de expansão.
+                        </p>
+                    </div>
+                    <a href="https://www.behance.net/Anallux" target="_blank" class="btn btn-neon">
+                        Conhecer Meu Trabalho
+                        <span class="btn-icon">→</span>
+                    </a>
+                </div>
+                <div class="about-features">
+                    <div class="feature-card">
+                        <div class="feature-icon">👥</div>
+                        <h3>+50 Clientes Atendidos</h3>
+                        <p>Pequenos negócios e empreendedores que confiaram no meu trabalho</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🎯</div>
+                        <h3>Resultados Comprovados</h3>
+                        <p>Aumento médio de 200% no engajamento dos clientes</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">💡</div>
+                        <h3>Criatividade & Estratégia</h3>
+                        <p>Combinando design impactante com estratégias que convertem</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title gradient-text">Meus Projetos</h2>
+                <p class="section-description">Alguns dos trabalhos que já desenvolvi para clientes</p>
+            </div>
+            <!-- Filter Categories -->
+            <div class="portfolio-filters">
+                <button class="filter-btn active" onclick="filterPortfolio('all')">Todos os Projetos</button>
+                <button class="filter-btn" onclick="filterPortfolio('design')">Design Gráfico</button>
+                <button class="filter-btn" onclick="filterPortfolio('identidade')">Identidade Visual</button>
+                <button class="filter-btn" onclick="filterPortfolio('manipulacao')">Manipulação</button>
+            </div>
+            <!-- Portfolio Grid -->
+            <div class="portfolio-grid" id="portfolio-grid">
+                <!-- Design Gráfico -->
+                <div class="portfolio-item" data-category="design">
+                    <img src="assets/img/design graficos/dg 1.png" alt="Design Gráfico - Evento Luta">
+                    <div class="portfolio-overlay">
+                        <h3>Design Gráfico - Evento Luta</h3>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="design">
+                    <img src="assets/img/design graficos/dg 2.png" alt="Design Gráfico - Mar Aberto">
+                    <div class="portfolio-overlay">
+                        <h3>Design Gráfico - Fardamento Mar Aberto</h3>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="design">
+                    <img src="assets/img/design graficos/dg 3.png" alt="Design Gráfico - Ringue da Luta">
+                    <div class="portfolio-overlay">
+                        <h3>Design Gráfico - Fardamento Ringue da Luta</h3>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="design">
+                    <img src="assets/img/design graficos/dg 4.png" alt="Design Gráfico - Camisa Personalizada">
+                    <div class="portfolio-overlay">
+                        <h3>Design Gráfico - Camisa Personalizada</h3>
+                    </div>
+                </div>
+                <!-- Identidade Visual -->
+                <div class="portfolio-item" data-category="identidade">
+                    <img src="assets/img/identidade visual/idv 1.jpg" alt="Identidade Visual - Logo IRIS">
+                    <div class="portfolio-overlay">
+                        <h3>Identidade Visual - IRIS</h3>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="identidade">
+                    <img src="assets/img/identidade visual/idv 2.jpg" alt="Identidade Visual - Mockup IRIS">
+                    <div class="portfolio-overlay">
+                        <h3>Identidade Visual - Mockup 1</h3>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="identidade">
+                    <img src="assets/img/identidade visual/idv 3.jpg" alt="Identidade Visual - Mockup IRIS">
+                    <div class="portfolio-overlay">
+                        <h3>Identidade Visual - Mockup 2</h3>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="identidade">
+                    <img src="assets/img/identidade visual/idv 4.jpg" alt="Identidade Visual - Aplicações">
+                    <div class="portfolio-overlay">
+                        <h3>Identidade Visual - Aplicações</h3>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="identidade">
+                    <img src="assets/img/identidade visual/idv 5.jpg" alt="Identidade Visual - Aplicações">
+                    <div class="portfolio-overlay">
+                        <h3>Identidade Visual - Aplicações</h3>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="identidade">
+                    <img src="assets/img/identidade visual/idv 6.jpg" alt="Identidade Visual - Aplicações">
+                    <div class="portfolio-overlay">
+                        <h3>Identidade Visual - Aplicações</h3>
+                    </div>
+                </div>
+                <!-- Manipulação -->
+                <div class="portfolio-item" data-category="manipulacao">
+                    <img src="assets/img/manipulacao imagem/mp 1.jpg" alt="Manipulação - Conceitual">
+                    <div class="portfolio-overlay">
+                        <h3>Manipulação - Conceitual</h3>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="manipulacao">
+                    <img src="assets/img/manipulacao imagem/mp 2.jpg" alt="Manipulação - Artística">
+                    <div class="portfolio-overlay">
+                        <h3>Manipulação - Artística</h3>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="manipulacao">
+                    <img src="assets/img/manipulacao imagem/mp 3.jpg" alt="Manipulação - Artística">
+                    <div class="portfolio-overlay">
+                        <h3>Manipulação - Artística</h3>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="manipulacao">
+                    <img src="assets/img/manipulacao imagem/mp 4.jpg" alt="Manipulação - Artística">
+                    <div class="portfolio-overlay">
+                        <h3>Manipulação - Artística</h3>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="manipulacao">
+                    <img src="assets/img/ringue da luta/rdl 1.jpg" alt="Manipulação - Social Media">
+                    <div class="portfolio-overlay">
+                        <h3>Manipulação - Social Media</h3>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="manipulacao">
+                    <img src="assets/img/ringue da luta/rdl 2.jpg" alt="Manipulação - Social Media">
+                    <div class="portfolio-overlay">
+                        <h3>Manipulação - Social Media</h3>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="manipulacao">
+                    <img src="assets/img/ringue da luta/rdl 3.jpg" alt="Manipulação - Social Media">
+                    <div class="portfolio-overlay">
+                        <h3>Manipulação - Social Media</h3>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="manipulacao">
+                    <img src="assets/img/ringue da luta/rdl 4.jpg" alt="Manipulação - Social Media">
+                    <div class="portfolio-overlay">
+                        <h3>Manipulação - Social Media</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    Planos de
+                    <span class="gradient-text">Serviço</span>
+                </h2>
+                <p class="section-description">Design gráfico & social media com foco em resultados</p>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3 class="plan-name">PLANO BAMBU</h3>
+                        <p class="plan-description">Ideal para pequenos negócios que estão começando</p>
+                        <div class="plan-price">
+                            <span class="price">R$ 450</span>
+                            <span class="period">/mês</span>
+                        </div>
+                        <div class="price-contract">ou R$ 400/mês com contrato fixo</div>
+                    </div>
+                    <ul class="plan-features">
+                        <li>✓ 6 posts para feed (promocionais + institucionais)</li>
+                        <li>✓ 6 artes para stories (temáticos e promocionais)</li>
+                        <li>✓ Edição básica de imagens</li>
+                        <li>✓ Google Planilha de cronograma mensal</li>
+                    </ul>
+                    <button class="btn btn-outline plan-btn"
+                        onclick="openWhatsApp('Olá! Tenho interesse no *Plano Bambu* de design social media.')">
+                        Contratar Plano
+                    </button>
+                </div>
+                <div class="pricing-card popular">
+                    <div class="popular-badge">
+                        <span>★ Mais Popular</span>
+                    </div>
+                    <div class="pricing-header">
+                        <h3 class="plan-name">PLANO PANDA</h3>
+                        <p class="plan-description">O mais procurado para negócios em crescimento</p>
+                        <div class="plan-price">
+                            <span class="price">R$ 700</span>
+                            <span class="period">/mês</span>
+                        </div>
+                        <div class="price-contract">ou R$ 650/mês com contrato fixo</div>
+                    </div>
+                    <ul class="plan-features">
+                        <li>✓ 9 posts para feed</li>
+                        <li>✓ 9 stories (incluindo gifs, contagem regressiva, CTA)</li>
+                        <li>✓ Pacote de stories temáticos</li>
+                        <li>✓ Organização do portfólio em destaques</li>
+                    </ul>
+                    <button class="btn btn-neon plan-btn"
+                        onclick="openWhatsApp('Olá! Tenho interesse no *Plano Panda* de design social media.')">
+                        Contratar Plano
+                    </button>
+                </div>
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3 class="plan-name">PLANO KUNG FU</h3>
+                        <p class="plan-description">Para negócios que querem máximo resultado</p>
+                        <div class="plan-price">
+                            <span class="price">R$ 1.100</span>
+                            <span class="period">/mês</span>
+                        </div>
+                        <div class="price-contract">ou R$ 1.000/mês com contrato fixo</div>
+                    </div>
+                    <ul class="plan-features">
+                        <li>✓ 12 posts para feed com artes promocionais e informativas</li>
+                        <li>✓ 15 stories animados e estratégicos com copy profissional</li>
+                        <li>✓ Portfólio visual atualizado nos destaques</li>
+                        <li>✓ Organização visual do feed + alinhamento com campanhas</li>
+                    </ul>
+                    <button class="btn btn-outline plan-btn"
+                        onclick="openWhatsApp('Olá! Tenho interesse no *Plano Kung FU* de design social media.')">
+                        Contratar Plano
+                    </button>
+                </div>
+            </div>
+            <div class="pricing-quote">
+                <p>"Fazendo parte da maior resistência de criativos do mundo, o quadrante 28 alfa. Todos unidos como uma
+                    família"</p>
+                <span>- Q28A</span>
+            </div>
+        </div>
+    </section>
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    Vamos
+                    <span class="gradient-text">Criar</span>
+                    Algo Incrível Juntos
+                </h2>
+                <p class="section-description">
+                    Pronto para transformar sua marca? Entre em contato conosco e
+                    vamos dar vida aos seus sonhos criativos.
+                </p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Entre em Contato</h3>
+                    <div class="contact-items">
+                        <div class="contact-item">
+                            <div class="contact-icon">📞</div>
+                            <div>
+                                <h4>Telefone</h4>
+                                <p>(81) 99704-9467</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">✉️</div>
+                            <div>
+                                <h4>E-mail</h4>
+                                <p>anallux.design@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📍</div>
+                            <div>
+                                <h4>Endereço</h4>
+                                <p>Recife, PE<br>Atendimento Online</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="briefing-card">
+                        <h4>🎨 Briefing Criativo Gratuito</h4>
+                        <p>
+                            Agende uma conversa gratuita de 30 minutos e descubra como
+                            podemos elevar sua marca ao próximo nível.
+                        </p>
+                        <button id="briefing-whatsapp-btn" class="btn btn-accent">Agendar Briefing Gratuito</button>
+                    </div>
+                </div>
+                <div class="contact-form-container">
+                    <form class="contact-form" action="https://formspree.io/f/xblkolke" method="POST">
+                        <h3>Envie sua Mensagem</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="form-name">Nome *</label>
+                                <!-- Adicionado o atributo 'name' para enviar os dados para o Formspree -->
+                                <input type="text" id="form-name" name="Nome" placeholder="Seu nome completo" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-company">Empresa</label>
+                                <!-- Adicionado o atributo 'name' -->
+                                <input type="text" id="form-company" name="Empresa" placeholder="Nome da empresa">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="form-email">E-mail *</label>
+                                <!-- Adicionado o atributo 'name' -->
+                                <input type="email" id="form-email" name="Email" placeholder="seu@email.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-phone">Telefone</label>
+                                <!-- Adicionado o atributo 'name' -->
+                                <input type="tel" id="form-phone" name="Telefone" placeholder="(11) 99999-9999">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-message">Como podemos ajudar? *</label>
+                            <!-- Adicionado o atributo 'name' -->
+                            <textarea id="form-message" name="Mensagem"
+                                placeholder="Descreva seu projeto ou necessidade..." required></textarea>
+                        </div>
+                        <div class="form-buttons">
+                            <button type="submit" class="btn btn-hero btn-full">
+                                Enviar Mensagem
+                                <span class="btn-icon">→</span>
+                            </button>
+                            <button type="button" class="btn btn-outline btn-full"
+                                onclick="openWhatsApp('Olá! Gostaria de saber mais sobre seus serviços')">
+                                Falar no WhatsApp
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-company">
+                    <div class="footer-logo gradient-text">ANALLUX</div>
+                    <p>
+                        Agência criativa especializada em design e social media.
+                        Transformamos ideias em marcas inesquecíveis.
+                    </p>
+                    <div class="footer-social">
+                        <a href="https://www.behance.net/Anallux" class="social-link" target="_blank">
+                            <img src="https://img.icons8.com/?size=100&id=NaKGhBQLXOes&format=png&color=000000"
+                                alt="Behance Icon" style="width: 24px; height: 24px;">
+                        </a>
+                        <a href="https://www.linkedin.com/in/ana-guerra-5b66a7357/" class="social-link" target="_blank">
+                            <img src="https://img.icons8.com/?size=100&id=MR3dZdlA53te&format=png&color=000000"
+                                alt="LinkedIn Icon" style="width: 24px; height: 24px;">
+                        </a>
+                        <a href="https://www.instagram.com/_anallux_/?__pwa=1" class="social-link" target="_blank">
+                            <img src="https://img.icons8.com/?size=100&id=32323&format=png&color=000000"
+                                alt="Instagram Icon" style="width: 24px; height: 24px;">
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Serviços</h3>
+                    <ul>
+                        <li>
+                            <a href="https://wa.me/5581997049467?text=Olá! Tenho interesse em Identidade Visual."
+                                target="_blank">
+                                Identidade Visual
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://wa.me/5581997049467?text=Olá! Tenho interesse em Social Media."
+                                target="_blank">
+                                Social Media
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://wa.me/5581997049467?text=Olá! Tenho interesse em Design Gráfico."
+                                target="_blank">
+                                Design Gráfico
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://wa.me/5581997049467?text=Olá! Tenho interesse em Websites."
+                                target="_blank">
+                                Websites
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://wa.me/5581997049467?text=Olá! Tenho interesse em Marketing Digital."
+                                target="_blank">
+                                Marketing Digital
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contato</h3>
+                    <div class="footer-contact">
+                        <div class="footer-contact-item">
+                            <span>📞</span>
+                            <span>(81) 99704-9467</span>
+                        </div>
+                        <div class="footer-contact-item">
+                            <span>✉️</span>
+                            <span>anallux.design@gmail.com</span>
+                        </div>
+                        <div class="footer-contact-item">
+                            <span>📍</span>
+                            <span>Recife, PE<br>Atendimento Online</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-copyright">
+                    © 2025 ANALLUX. Todos os direitos reservados.
+                </div>
+                <div class="footer-links">
+                    <a href="pages/privacidade.html" target="_blank">Política de Privacidade</a>
+                    <a href="pages/termos.html" target="_blank">Termos de Uso</a>
+                    <a href="pages/lgpd.html" target="_blank">LGPD</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

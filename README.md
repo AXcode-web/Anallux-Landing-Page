@@ -1,4 +1,4 @@
-# 🐼 Anallux | Design Social Media (Versão Escura)
+# 🐼 Anallux | Design Social Media
 
 Bem-vindo ao **Anallux Landing Page**, a landing page oficial da Anallux, uma agência criativa focada em **design para redes sociais**, **branding** e **presença digital estratégica**. Esta versão traz um estilo escuro e moderno, pensado para transmitir sofisticação, ousadia e impacto visual.
 

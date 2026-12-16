@@ -73,7 +73,7 @@ O objetivo principal deste projeto é apresentar o portfólio e serviços da Ana
 
 1. **Clone o repositório:**  
 ```bash
-   git clone https://github.com/seu-usuario/anallux-landing-page.git
+   git clone https://github.com/AXcode-web/Anallux-Landing-Page.git
    ```
 2. **Acesse a pasta do projeto:**
 ```bash

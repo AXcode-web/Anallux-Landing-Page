@@ -1,5 +1,9 @@
 # 🐼 Anallux | Design Social Media
 
+🖥️ **Live demo:** https://axcode-web.github.io/Anallux-Landing-Page/
+
+Projeto freelance desenvolvido por Alexandre Abreu.
+
 Bem-vindo ao **Anallux Landing Page**, a landing page oficial da Anallux, uma agência criativa focada em **design para redes sociais**, **branding** e **presença digital estratégica**. Esta versão traz um estilo escuro e moderno, pensado para transmitir sofisticação, ousadia e impacto visual.
 
 ---
@@ -50,11 +54,10 @@ O objetivo principal deste projeto é apresentar o portfólio e serviços da Ana
    - Informações de contato: e‑mail, telefone e endereço.  
    - Direitos autorais
 
-8. **Interatividades (Sugestões)**  
+8. **Interatividades**  
    - **ScrollReveal.js** para animações on‑scroll suaves.  
    - **Typed.js** para efeito de digitação no Hero.  
-   - **Swiper.js** ou **Glide.js** para sliders/carrosséis de imagens.  
-   - **Botão flutuante de WhatsApp** para contato instantâneo com efeito hover.
+   - **Chamadas para contato** via WhatsApp nos planos e no rodapé.
 
 ---
 
@@ -115,9 +118,9 @@ Anallux-Landing-Page/
 │           ├── rdl 2.jpg
 │           ├── rdl 3.jpg
 │           └── rdl 4.jpg
-├── js/                   # (Opcional) Scripts JavaScript
+├── js/                   # Scripts JavaScript
 │   └── script.js
-├── css/                  # (Opcional) Arquivo de estilos externo
+├── css/                  # Arquivo de estilos externo
 │   └── style.css
 └── pages/
     └── termos.html
@@ -133,7 +136,7 @@ Anallux-Landing-Page/
 
 **-Imagens:** substitua os arquivos em assets/img/ pelos seus próprios.
 
-**-Animações:** adicione/atualize scripts em assets/js/ e referencie no index.html.
+**-Animações:** adicione/atualize scripts em js/ e referencie no index.html.
 
 **-Formulário de contato:** insira um form com Action para Formspree, Netlify Forms ou seu backend.
 
